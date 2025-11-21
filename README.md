@@ -9,7 +9,7 @@ Este projeto implementa um CRUD de Categorias utilizando Laravel, MySQL e Docker
 
 1. Clone o repositório:
    ```bash
-   git clone [https://github.com/SEU_USUARIO/NOME_DO_REPO.git](https://github.com/bielgiglio/crud-laravel-docker-p2.git)
+   git clone https://github.com/bielgiglio/crud-laravel-docker-p2.git
    ```
 
 2. Suba os containers:
